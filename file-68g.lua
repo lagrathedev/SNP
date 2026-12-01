@@ -7,7 +7,7 @@
         * After landing: waits for Enabled, force-enables, strips line-of-sight,
           sets Exclusivity=AlwaysShow, HoldDuration=0.
         * Fire order reversed — real prompt API first, executor bypass last.
-        * Tries 4 approach angles per pack before moving on.
+        * Tries 4 approach angles per pack before moving on.r
         * Verifies by ownership/ancestor/action change, not just Enabled.
 ]]
 
